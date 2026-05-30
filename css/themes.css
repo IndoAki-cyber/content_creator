@@ -1,0 +1,254 @@
+body.creator-mode {
+--primary: #9b5cff;
+}
+
+/* ========================= */
+/* GAMING MODE */
+/* ========================= */
+
+body.gaming-mode {
+--primary: #00e5ff;
+}
+
+body.gaming-mode .hero-content h1 {
+color: #00e5ff;
+text-shadow: 0 0 20px rgba(0,229,255,0.6);
+}
+
+body.gaming-mode .content-grid {
+grid-template-columns: 1fr;
+}
+
+body.gaming-mode .content-card {
+display: flex;
+align-items: center;
+gap: 30px;
+}
+
+body.gaming-mode .content-card img {
+width: 320px;
+height: 220px;
+}
+
+body.gaming-mode .stats-container {
+grid-template-columns: repeat(2, 1fr);
+}
+
+body.gaming-mode .navbar {
+background: rgba(0,229,255,0.08);
+}
+
+/* ========================= */
+/* CORPORATE MODE */
+/* ========================= */
+
+body.corporate-mode {
+--primary: #00c853;
+}
+
+body.corporate-mode .hero-content {
+max-width: 1000px;
+}
+
+body.corporate-mode .hero-content h1 {
+font-size: 4rem;
+color: #00c853;
+}
+
+body.corporate-mode .content-grid {
+grid-template-columns: repeat(4, 1fr);
+}
+
+body.corporate-mode .content-card img {
+height: 180px;
+}
+
+body.corporate-mode .about {
+gap: 120px;
+}
+
+body.corporate-mode .navbar {
+background: rgba(0,200,83,0.08);
+}
+
+/* ========================= */
+/* LUXURY MODE */
+/* ========================= */
+
+body.luxury-mode {
+--primary: #d4af37;
+}
+
+body.luxury-mode .hero-content h1 {
+color: #d4af37;
+letter-spacing: 5px;
+}
+
+body.luxury-mode .content-grid {
+grid-template-columns: 1fr;
+}
+
+body.luxury-mode .content-card {
+padding: 20px;
+}
+
+body.luxury-mode .content-card img {
+height: 450px;
+}
+
+body.luxury-mode .stats-container {
+grid-template-columns: repeat(2, 1fr);
+}
+
+body.luxury-mode .navbar {
+background: rgba(212,175,55,0.08);
+}
+
+/* ========================= */
+/* SECRET HEXAVORA MODE */
+/* ========================= */
+
+body.hexavora-mode .hero-content h1 {
+font-size: 7rem;
+color: #ffffff;
+text-shadow:
+0 0 20px rgba(155,92,255,0.6),
+0 0 50px rgba(155,92,255,0.4);
+}
+
+body.hexavora-mode .content-grid {
+grid-template-columns: 1fr;
+}
+
+body.hexavora-mode .stats-container {
+grid-template-columns: repeat(2, 1fr);
+}
+
+body.hexavora-mode .navbar {
+background: rgba(155,92,255,0.12);
+}
+/* GAMING BACKGROUND */
+
+body.gaming-mode {
+    background:
+    radial-gradient(circle at 20% 20%,
+    rgba(0,229,255,0.15),
+    transparent 35%),
+
+    radial-gradient(circle at 80% 80%,
+    rgba(0,150,255,0.15),
+    transparent 35%),
+
+    #050505;
+}
+
+
+/* CORPORATE BACKGROUND */
+
+body.corporate-mode {
+    background:
+    linear-gradient(
+    135deg,
+    #06130b,
+    #081b11,
+    #050505
+    );
+}
+
+
+/* LUXURY BACKGROUND */
+
+body.luxury-mode {
+    background:
+    radial-gradient(circle at center,
+    rgba(212,175,55,0.15),
+    transparent 50%),
+
+    linear-gradient(
+    135deg,
+    #0f0c05,
+    #050505
+    );
+}
+
+
+/* HEXAVORA MODE */
+
+body.hexavora-mode {
+    background:
+    radial-gradient(circle at 20% 20%,
+    rgba(155,92,255,0.25),
+    transparent 30%),
+
+    radial-gradient(circle at 80% 80%,
+    rgba(0,229,255,0.18),
+    transparent 30%),
+
+    radial-gradient(circle at center,
+    rgba(255,255,255,0.05),
+    transparent 40%),
+
+    #030303;
+}
+body.gaming-mode .content-card,
+body.gaming-mode .stats-box,
+body.gaming-mode .stat-card {
+    border: 1px solid rgba(0,229,255,0.4);
+
+    box-shadow:
+    0 0 20px rgba(0,229,255,0.15);
+}
+
+body.gaming-mode .section-tag {
+    color: #00e5ff;
+}
+
+body.gaming-mode .primary-btn {
+    background: #00e5ff;
+    color: black;
+}
+body.corporate-mode .content-card,
+body.corporate-mode .stats-box,
+body.corporate-mode .stat-card {
+
+    border: 1px solid rgba(0,200,83,0.25);
+
+    background:
+    rgba(255,255,255,0.03);
+}
+
+body.corporate-mode .section-tag {
+    color: #00c853;
+}
+body.luxury-mode .content-card,
+body.luxury-mode .stats-box,
+body.luxury-mode .stat-card {
+
+    border: 1px solid rgba(212,175,55,0.4);
+
+    box-shadow:
+    0 0 30px rgba(212,175,55,0.08);
+}
+
+body.luxury-mode .section-tag {
+    color: #d4af37;
+}
+
+body.luxury-mode .primary-btn {
+    background: #d4af37;
+    color: black;
+}
+body.hexavora-mode .content-card,
+body.hexavora-mode .stats-box,
+body.hexavora-mode .stat-card {
+
+    border: 1px solid rgba(155,92,255,0.35);
+
+    box-shadow:
+    0 0 25px rgba(155,92,255,0.15);
+}
+
+body.hexavora-mode .section-tag {
+    color: #9b5cff;
+}
+
